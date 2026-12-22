@@ -1,11 +1,9 @@
 # MSH6 p.(Arg772Trp) — structural analysis of pathogenic missense variants in MutSα
 
 Code, data and figures behind the ISBR Research Article *"Most pathogenic MSH6 missense
-variants are buried: p.(Arg772Trp) in the conserved loop of MutSα"*
+variants lie in the buried core of the mismatch-recognition complex"*
 (A. A. Novikov, ITMO University, course *Structural Bioinformatics in the Aspect of
 Medical Genetics*, 2026).
-
-The manuscript and its supplementary information are in `manuscript/`.
 
 ## Question
 
