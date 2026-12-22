@@ -1,0 +1,202 @@
+{
+ "clinvar_release": "2026-10-11",
+ "gene": {
+  "gene_id": "ENSG00000116062",
+  "symbol": "MSH6",
+  "canonical_transcript_id": "ENST00000234420",
+  "chrom": "2",
+  "start": 47695530,
+  "stop": 47810063,
+  "strand": "+",
+  "gnomad_constraint": {
+   "exp_lof": 119.10254342182743,
+   "obs_lof": 85,
+   "oe_lof": 0.7136707374833643,
+   "oe_lof_lower": 0.5989423004786716,
+   "oe_lof_upper": 0.8547320352629197,
+   "exp_mis": 1655.2510388721143,
+   "obs_mis": 2163,
+   "oe_mis": 1.3067504258893956,
+   "oe_mis_lower": 1.2614739578122018,
+   "oe_mis_upper": 1.3539220751087873,
+   "exp_syn": 586.9172458865174,
+   "obs_syn": 830,
+   "oe_syn": 1.414168702346299,
+   "oe_syn_lower": 1.3360639466343647,
+   "oe_syn_upper": 1.497618257472261,
+   "pli": 1.720419131593322e-20,
+   "lof_z": 2.6508843679419276,
+   "mis_z": -5.322611639505331,
+   "syn_z": -5.986859401099275
+  }
+ },
+ "variants": {
+  "R772W": {
+   "variant_id": "2-47800297-C-T",
+   "reference_genome": "GRCh38",
+   "chrom": "2",
+   "pos": 47800297,
+   "ref": "C",
+   "alt": "T",
+   "rsids": [
+    "rs63750138"
+   ],
+   "exome": {
+    "ac": 1,
+    "an": 1461876,
+    "af": 6.840525461803874e-07,
+    "homozygote_count": 0,
+    "hemizygote_count": 0,
+    "filters": []
+   },
+   "genome": {
+    "ac": 1,
+    "an": 152060,
+    "af": 6.576351440220966e-06,
+    "homozygote_count": 0,
+    "hemizygote_count": 0,
+    "filters": []
+   }
+  },
+  "R1076G": {
+   "variant_id": "2-47803473-C-G",
+   "reference_genome": "GRCh38",
+   "chrom": "2",
+   "pos": 47803473,
+   "ref": "C",
+   "alt": "G",
+   "rsids": [
+    "rs63750617"
+   ],
+   "exome": {
+    "ac": 2,
+    "an": 1461874,
+    "af": 1.3681069640748791e-06,
+    "homozygote_count": 0,
+    "hemizygote_count": 0,
+    "filters": []
+   },
+   "genome": null
+  },
+  "R1076C": {
+   "variant_id": "2-47803473-C-T",
+   "reference_genome": "GRCh38",
+   "chrom": "2",
+   "pos": 47803473,
+   "ref": "C",
+   "alt": "T",
+   "rsids": [
+    "rs63750617"
+   ],
+   "exome": {
+    "ac": 78,
+    "an": 1461874,
+    "af": 5.335617159892029e-05,
+    "homozygote_count": 0,
+    "hemizygote_count": 0,
+    "filters": []
+   },
+   "genome": {
+    "ac": 3,
+    "an": 152064,
+    "af": 1.9728535353535355e-05,
+    "homozygote_count": 0,
+    "hemizygote_count": 0,
+    "filters": []
+   }
+  }
+ },
+ "clingen": {
+  "validity": [
+   {
+    "symbol": "MSH6",
+    "hgnc_id": "HGNC:7329",
+    "symbol_id": "HGNC:7329",
+    "ep": "Hereditary Cancer Gene Curation Expert Panel",
+    "affiliate_id": "40023",
+    "disease_name": "mismatch repair cancer syndrome 1  ",
+    "mondo": "MONDO:0010159",
+    "moi": "AR",
+    "sop": "SOP6",
+    "classification": "Definitive",
+    "order": 20,
+    "perm_id": "CGGV:assertion_b7d02927-ac93-4a43-a86d-01cd381f4e9f-2018-10-09T145726.378Z",
+    "animal_model_only": 0,
+    "report_id": "b7d02927-ac93-4a43-a86d-01cd381f4e9f",
+    "released": "10/09/2018",
+    "date": "2018-10-09T14:57:26.378Z"
+   },
+   {
+    "symbol": "MSH6",
+    "hgnc_id": "HGNC:7329",
+    "symbol_id": "HGNC:7329",
+    "ep": "Hereditary Cancer Gene Curation Expert Panel",
+    "affiliate_id": "40023",
+    "disease_name": "Lynch syndrome  ",
+    "mondo": "MONDO:0005835",
+    "moi": "AD",
+    "sop": "SOP9",
+    "classification": "Definitive",
+    "order": 20,
+    "perm_id": "CGGV:assertion_bc6e042d-74ad-42fc-9638-7f53f8bc32f9-2023-07-05T170000.000Z",
+    "animal_model_only": 0,
+    "report_id": "bc6e042d-74ad-42fc-9638-7f53f8bc32f9",
+    "released": "07/05/2023",
+    "date": "2023-07-05T17:00:00.000Z"
+   },
+   {
+    "symbol": "MSH6",
+    "hgnc_id": "HGNC:7329",
+    "symbol_id": "HGNC:7329",
+    "ep": "Hereditary Cancer Gene Curation Expert Panel",
+    "affiliate_id": "40023",
+    "disease_name": "hereditary breast carcinoma  ",
+    "mondo": "MONDO:0016419",
+    "moi": "AD",
+    "sop": "SOP9",
+    "classification": "Disputed",
+    "order": 14,
+    "perm_id": "CGGV:assertion_d3c3cce5-7d58-4800-a956-e83c092071de-2023-12-21T180000.000Z",
+    "animal_model_only": 0,
+    "report_id": "d3c3cce5-7d58-4800-a956-e83c092071de",
+    "released": "12/21/2023",
+    "date": "2023-12-21T18:00:00.000Z"
+   }
+  ],
+  "dosage": [
+   {
+    "type": 0,
+    "symbol": "MSH6",
+    "hgnc_id": "HGNC:7329",
+    "symbol_id": "HGNC:7329",
+    "locus": "protein-coding gene",
+    "location": "2p16.3",
+    "relationship": null,
+    "grch37": "chr2:48010284-48034092",
+    "grch38": "chr2:47783145-47810101",
+    "acmgsf": 1,
+    "pli": 0,
+    "hi": 6.24,
+    "haplo_assertion": "3",
+    "triplo_assertion": "0",
+    "omim": "Yes",
+    "omimlink": "600678",
+    "morbid": "Yes",
+    "omimcombo": 3,
+    "haplo_history": null,
+    "hhr": 0,
+    "triplo_history": null,
+    "thr": 0,
+    "plof": 0.84,
+    "date": "10/13/2021",
+    "rawdate": "2021-10-13T12:40:38.000-0400",
+    "haplo_disease": "Colorectal cancer, hereditary nonpolyposis, type 5",
+    "haplo_disease_id": "MONDO:0005835",
+    "triplo_disease": null,
+    "triplo_disease_id": null,
+    "haplo_mondo": "MONDO:0005835",
+    "triplo_mondo": null
+   }
+  ]
+ }
+}

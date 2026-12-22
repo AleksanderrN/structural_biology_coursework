@@ -1,0 +1,43 @@
+c,p,block,clinvar,stars,VCV
+c.457G>A,p.Gly153Ser,B1,Pathogenic/Likely pathogenic,2,VCV000410411.15
+c.1100A>G,p.His367Arg,B2,Pathogenic,3,VCV000520541.8
+c.1109T>C,p.Leu370Ser,B2,Pathogenic/Likely pathogenic,2,VCV000089172.64
+c.1193T>A,p.Val398Glu,B2,Pathogenic,3,VCV000089179.2
+c.1238G>C,p.Trp413Ser,B2,Likely pathogenic,2,VCV000237131.13
+c.1237T>C,p.Trp413Arg,B2,Likely pathogenic,2,VCV001494223.7
+c.1239G>C,p.Trp413Cys,B2,Pathogenic/Likely pathogenic,2,VCV000428352.14
+c.1252T>C,p.Ser418Pro,B2,Likely pathogenic,3,VCV000633497.1
+c.1294T>C,p.Phe432Leu,B2,Likely pathogenic,2,VCV001769181.9
+c.1295T>C,p.Phe432Ser,B2,Pathogenic/Likely pathogenic,2,VCV000183760.43
+c.1304T>C,p.Leu435Pro,B2,Pathogenic/Likely pathogenic,2,VCV000089186.23
+c.1316A>G,p.Asp439Gly,B2,Pathogenic/Likely pathogenic,2,VCV000185673.17
+c.1346T>C,p.Leu449Pro,B2,Pathogenic,3,VCV000089189.41
+c.1439T>A,p.Val480Glu,B2,Pathogenic,3,VCV000633495.1
+c.1445G>C,p.Arg482Pro,B2,Likely pathogenic,3,VCV000561174.2
+c.1621A>C,p.Ser541Arg,B2,Likely pathogenic,3,VCV000126891.13
+c.1754T>C,p.Leu585Pro,B2,Pathogenic/Likely pathogenic,2,VCV000089220.51
+c.2057G>A,p.Gly686Asp,B2,Likely pathogenic,3,VCV000089245.52
+c.2080T>C,p.Cys694Arg,B2,Pathogenic/Likely pathogenic,2,VCV000089248.13
+c.2117T>C,p.Phe706Ser,B2,Likely pathogenic,3,VCV000089254.18
+c.2234T>A,p.Ile745Asn,B2,Likely pathogenic,3,VCV000561175.2
+c.2300C>T,p.Thr767Ile,B2,Pathogenic,3,VCV000141058.26
+c.2314C>T,p.Arg772Trp,B2,Pathogenic,3,VCV000089267.88
+c.2341C>T,p.Pro781Ser,B2,Pathogenic/Likely pathogenic,2,VCV001789871.6
+c.2342C>T,p.Pro781Leu,B2,Pathogenic/Likely pathogenic,2,VCV000433914.12
+c.2559G>C,p.Lys853Asn,B2,Pathogenic/Likely pathogenic,2,VCV000486911.16
+c.2906A>G,p.Tyr969Cys,B3,Likely pathogenic,3,VCV000234622.42
+c.3163G>C,p.Ala1055Pro,B4,Likely pathogenic,3,VCV000126892.28
+c.3172G>C,p.Asp1058His,B4,Likely pathogenic,3,VCV000218057.17
+c.3188T>G,p.Leu1063Arg,B4,Pathogenic,3,VCV000410436.27
+c.3226C>G,p.Arg1076Gly,B4,Pathogenic/Likely pathogenic,2,VCV000428337.25
+c.3226C>T,p.Arg1076Cys,B4,Likely pathogenic,3,VCV000089357.153
+c.3416G>T,p.Gly1139Val,B4,Likely pathogenic,2,VCV000433923.18
+c.3431T>G,p.Met1144Arg,B4,Likely pathogenic,2,VCV000220619.24
+c.3464A>G,p.Gln1155Arg,B4,Likely pathogenic,2,VCV001318850.7
+c.3469G>T,p.Gly1157Cys,B4,Pathogenic/Likely pathogenic,2,VCV000142773.30
+c.3469G>A,p.Gly1157Ser,B4,Likely pathogenic,2,VCV000089393.19
+c.3470G>A,p.Gly1157Asp,B4,Pathogenic/Likely pathogenic,2,VCV000619540.11
+c.3577G>A,p.Glu1193Lys,B4,Pathogenic/Likely pathogenic,2,VCV000089422.25
+c.3592G>C,p.Ala1198Pro,B4,Likely pathogenic,2,VCV001732998.4
+c.3632T>C,p.Leu1211Pro,B4,Pathogenic,3,VCV000219294.25
+c.3725G>A,p.Arg1242His,B4,Pathogenic/Likely pathogenic,2,VCV000140866.46

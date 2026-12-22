@@ -1,0 +1,17 @@
+# AlphaFold Server per-model PAE / contact matrices: ~46 MB each, see README
+alphafold3/fold_msh6_msh2_full_data_*.json
+
+# coordinate files are downloaded by the notebook, see structures/README.md
+structures/*.cif
+structures/*.pdb
+
+# LaTeX build products
+manuscript/*.aux
+manuscript/*.log
+manuscript/*.out
+manuscript/*.toc
+
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

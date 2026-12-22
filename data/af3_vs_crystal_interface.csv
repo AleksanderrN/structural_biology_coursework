@@ -1,0 +1,5 @@
+entry,crystal_def,MSH6_AF3,MSH6_xtal,MSH6_both,MSH6_precision,MSH6_recall,MSH2_AF3,MSH2_xtal,MSH2_both,MSH2_precision,MSH2_recall,pairs_AF3,pairs_xtal,pairs_both,pair_precision,pair_recall
+2O8B,heavy,55,83,46,0.836,0.554,58,76,42,0.724,0.553,143,175,89,0.622,0.509
+2O8B,rep8,55,86,50,0.909,0.581,58,77,46,0.793,0.597,143,232,136,0.951,0.586
+8AG6,heavy,57,91,50,0.877,0.549,66,88,49,0.742,0.557,154,187,95,0.617,0.508
+8AG6,rep8,57,100,56,0.982,0.56,66,97,55,0.833,0.567,154,269,151,0.981,0.561

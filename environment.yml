@@ -1,0 +1,11 @@
+# requirements.txt plus PyMOL, which is needed only to ray-trace the panels of
+# the structure figure again (RENDER = True in the notebook).
+name: msh6-arg772trp
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pymol-open-source=3.1.0
+  - pip
+  - pip:
+      - -r requirements.txt

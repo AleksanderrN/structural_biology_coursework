@@ -1,0 +1,8 @@
+step,records left,excluded at this step
+ClinVar records for MSH6[gene],10942,
+protein change on NM_000179.3,9424,"1518 without one: intronic, UTR, splice-site, copy-number, other transcripts"
+change entirely inside one PAE block (5 Å),7280,2144 outside every block or crossing a block edge
+missense,3995,"3285: synonymous 1379, frameshift 1206, nonsense 505, in-frame 195"
+"P, LP or P/LP",66,"3929 VUS, conflicting, benign or unclassified"
+at least 2 review stars,42,24 with one star or none
+linked to a PubMed article,42,0

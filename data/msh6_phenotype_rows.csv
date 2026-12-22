@@ -1,0 +1,16 @@
+variant,genotype,patient,PMID,read,HP:0006716,HP:0012114,HP:0100615,HP:0002894,residue
+p.Arg772Trp,heterozygous,"proband, F (CRC 45, bladder 47)",18176851,full text,present,n.r.,n.r.,n.r.,772
+p.Arg772Trp,heterozygous,"mother of proband, F (EC 38, CRC 59)",18176851,full text,present,present,n.r.,n.r.,772
+p.Arg772Trp,heterozygous,"DD1, F (CRC 75)",14974087,"full text, Table 1",present,n.r.,n.r.,n.r.,772
+p.Arg772Trp,heterozygous,"case 1, F (EC 37)",36293153,"full text, Table 2",n.r.,present,n.r.,n.r.,772
+p.Gly686Asp,heterozygous,"G359, F, 53 y",26552419,Table 4 (HW6),n.r.,present,n.r.,n.r.,686
+p.Tyr969Cys,heterozygous,"family D2955, 6 carriers",20587412,Table 1 (HW6),present,n.r.,n.r.,n.r.,969
+p.Arg1076Cys,heterozygous,"case 27, M (CRC 46)",21056691,"full text, Table 2",present,n.a.,n.a.,n.r.,1076
+p.Arg1076Cys,heterozygous,I:56,27696107,"full text, Table 2",present,n.r.,n.r.,n.r.,1076
+p.Arg1242His,heterozygous,1 patient,36425062,Table 2 (HW6),present,n.r.,n.r.,n.r.,1242
+p.Arg1076Cys,CMMRD,"case 1, F (OC 27, EC 27, CRC 43)",38789506,full text,present,present,present,n.r.,1076
+p.Arg1076Cys,CMMRD,Gardès P3 (CRC 45),38789506,Table 1,present,n.r.,n.r.,n.r.,1076
+p.Arg1076Cys,CMMRD,"MMR120, with p.Gln475fs (GBM 27)",38789506,Table 1,n.r.,n.r.,n.r.,n.r.,1076
+p.Arg1076Cys,CMMRD,"III.1, M (CRC 32)",33422121,abstract; Gallon Table 1,present,n.a.,n.a.,n.r.,1076
+p.Arg1242His,CMMRD,"4.A, M",32642664,Table 1 (HW6),n.r.,n.a.,n.a.,n.r.,1242
+p.Arg1242His,CMMRD,"4.B, F",32642664,Table 1 (HW6),n.r.,n.r.,n.r.,n.r.,1242

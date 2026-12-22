@@ -1,0 +1,11 @@
+# Everything the notebook needs, except PyMOL (see environment.yml).
+# Tested with Python 3.13. matplotlib comes from PyPI because its wheels bundle
+# FreeType: the text in the figures then does not depend on the system library.
+biopython==1.89
+matplotlib==3.11.2
+numpy~=2.5.3
+pandas==3.0.5
+requests
+scipy==1.18.1
+jupyterlab
+nbconvert

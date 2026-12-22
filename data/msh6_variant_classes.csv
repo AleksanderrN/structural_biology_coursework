@@ -1,0 +1,43 @@
+c,p,block,clinvar,stars,VCV,class,in_2O8B,relSASA alone,relSASA +MSH2,relSASA +MSH2+DNA,d_DNA,d_MSH2,d_ADP,d_Mg,CA_B,pLDDT,AM,AM_class
+c.457G>A,p.Gly153Ser,B1,Pathogenic/Likely pathogenic,2,VCV000410411.15,not resolved,False,,,,,,,,,84.8,0.355,Amb
+c.1100A>G,p.His367Arg,B2,Pathogenic,3,VCV000520541.8,buried core,True,0.06,0.06,0.06,12.84,17.9,35.45,44.13,81.6,94.6,0.944,LPath
+c.1109T>C,p.Leu370Ser,B2,Pathogenic/Likely pathogenic,2,VCV000089172.64,buried core,True,0.07,0.07,0.07,13.3,18.43,36.03,45.97,81.2,94.8,0.814,LPath
+c.1193T>A,p.Val398Glu,B2,Pathogenic,3,VCV000089179.2,buried core,True,0.07,0.07,0.07,13.84,26.32,39.26,49.22,81.9,96.4,0.992,LPath
+c.1238G>C,p.Trp413Ser,B2,Likely pathogenic,2,VCV000237131.13,buried core,True,0.0,0.0,0.0,6.18,18.52,39.5,48.14,79.8,97.9,0.997,LPath
+c.1237T>C,p.Trp413Arg,B2,Likely pathogenic,2,VCV001494223.7,buried core,True,0.0,0.0,0.0,6.18,18.52,39.5,48.14,79.8,97.9,0.999,LPath
+c.1239G>C,p.Trp413Cys,B2,Pathogenic/Likely pathogenic,2,VCV000428352.14,buried core,True,0.0,0.0,0.0,6.18,18.52,39.5,48.14,79.8,97.9,0.998,LPath
+c.1252T>C,p.Ser418Pro,B2,Likely pathogenic,3,VCV000633497.1,buried core,True,0.16,0.16,0.16,14.18,24.78,37.39,46.64,84.0,96.9,0.988,LPath
+c.1294T>C,p.Phe432Leu,B2,Likely pathogenic,2,VCV001769181.9,DNA interface,True,0.39,0.39,0.0,3.27,12.09,48.88,55.54,80.9,96.7,1.0,LPath
+c.1295T>C,p.Phe432Ser,B2,Pathogenic/Likely pathogenic,2,VCV000183760.43,DNA interface,True,0.39,0.39,0.0,3.27,12.09,48.88,55.54,80.9,96.7,0.999,LPath
+c.1304T>C,p.Leu435Pro,B2,Pathogenic/Likely pathogenic,2,VCV000089186.23,buried core,True,0.0,0.0,0.0,6.04,9.81,39.43,46.25,79.7,98.1,0.999,LPath
+c.1316A>G,p.Asp439Gly,B2,Pathogenic/Likely pathogenic,2,VCV000185673.17,buried core,True,0.02,0.02,0.02,10.85,11.84,35.7,43.68,82.6,97.6,0.997,LPath
+c.1346T>C,p.Leu449Pro,B2,Pathogenic,3,VCV000089189.41,DNA interface,True,0.1,0.1,0.03,3.46,5.44,40.07,45.85,80.5,96.4,0.997,LPath
+c.1439T>A,p.Val480Glu,B2,Pathogenic,3,VCV000633495.1,buried core,True,0.0,0.0,0.0,14.35,10.62,35.85,42.5,82.8,97.9,0.992,LPath
+c.1445G>C,p.Arg482Pro,B2,Likely pathogenic,3,VCV000561174.2,buried core,True,0.04,0.04,0.04,14.23,15.5,42.17,49.0,81.8,97.9,0.998,LPath
+c.1621A>C,p.Ser541Arg,B2,Likely pathogenic,3,VCV000126891.13,buried core,True,0.0,0.0,0.0,34.9,23.14,32.13,37.2,84.4,98.6,0.991,LPath
+c.1754T>C,p.Leu585Pro,B2,Pathogenic/Likely pathogenic,2,VCV000089220.51,buried core,True,0.01,0.01,0.01,37.46,18.48,27.55,26.93,79.8,95.2,0.996,LPath
+c.2057G>A,p.Gly686Asp,B2,Likely pathogenic,3,VCV000089245.52,buried core,True,0.0,0.0,0.0,31.87,25.98,36.41,42.71,82.8,97.6,0.976,LPath
+c.2080T>C,p.Cys694Arg,B2,Pathogenic/Likely pathogenic,2,VCV000089248.13,buried core,True,0.01,0.01,0.01,22.55,18.98,37.9,44.3,77.8,97.4,0.971,LPath
+c.2117T>C,p.Phe706Ser,B2,Likely pathogenic,3,VCV000089254.18,buried core,True,0.09,0.09,0.09,37.72,27.7,42.62,43.07,80.4,96.5,0.973,LPath
+c.2234T>A,p.Ile745Asn,B2,Likely pathogenic,3,VCV000561175.2,buried core,True,0.0,0.0,0.0,37.28,13.71,15.63,17.1,94.9,86.6,0.986,LPath
+c.2300C>T,p.Thr767Ile,B2,Pathogenic,3,VCV000141058.26,buried core,True,0.01,0.01,0.01,30.22,12.92,31.15,35.48,79.2,96.7,0.977,LPath
+c.2314C>T,p.Arg772Trp,B2,Pathogenic,3,VCV000089267.88,buried core,True,0.11,0.11,0.11,27.78,12.53,29.11,31.18,77.9,94.6,0.87,LPath
+c.2341C>T,p.Pro781Ser,B2,Pathogenic/Likely pathogenic,2,VCV001789871.6,buried core,True,0.0,0.0,0.0,45.55,23.53,22.1,23.85,77.5,94.9,0.968,LPath
+c.2342C>T,p.Pro781Leu,B2,Pathogenic/Likely pathogenic,2,VCV000433914.12,buried core,True,0.0,0.0,0.0,45.55,23.53,22.1,23.85,77.5,94.9,0.967,LPath
+c.2559G>C,p.Lys853Asn,B2,Pathogenic/Likely pathogenic,2,VCV000486911.16,surface,True,0.39,0.39,0.39,10.33,11.15,46.13,50.62,77.6,89.4,0.942,LPath
+c.2906A>G,p.Tyr969Cys,B3,Likely pathogenic,3,VCV000234622.42,buried core,True,0.17,0.17,0.17,9.84,14.42,71.24,77.27,80.6,90.7,0.877,LPath
+c.3163G>C,p.Ala1055Pro,B4,Likely pathogenic,3,VCV000126892.28,buried core,True,0.05,0.05,0.05,35.94,19.73,32.33,36.42,80.8,97.2,0.989,LPath
+c.3172G>C,p.Asp1058His,B4,Likely pathogenic,3,VCV000218057.17,buried core,True,0.0,0.0,0.0,33.88,15.34,29.13,34.63,79.5,98.1,0.995,LPath
+c.3188T>G,p.Leu1063Arg,B4,Pathogenic,3,VCV000410436.27,buried core,True,0.0,0.0,0.0,41.83,19.24,22.66,28.35,79.0,96.5,0.906,LPath
+c.3226C>G,p.Arg1076Gly,B4,Pathogenic/Likely pathogenic,2,VCV000428337.25,surface,True,0.26,0.26,0.26,54.64,30.57,20.55,29.21,80.3,97.5,0.921,LPath
+c.3226C>T,p.Arg1076Cys,B4,Likely pathogenic,3,VCV000089357.153,surface,True,0.26,0.26,0.26,54.64,30.57,20.55,29.21,80.3,97.5,0.453,Amb
+c.3416G>T,p.Gly1139Val,B4,Likely pathogenic,2,VCV000433923.18,nucleotide site,True,0.2,0.2,0.2,52.63,9.28,2.79,6.52,80.9,84.2,0.999,LPath
+c.3431T>G,p.Met1144Arg,B4,Likely pathogenic,2,VCV000220619.24,buried core,True,0.0,0.0,0.0,50.49,13.3,6.38,6.38,81.7,93.8,0.995,LPath
+c.3464A>G,p.Gln1155Arg,B4,Likely pathogenic,2,VCV001318850.7,buried core,True,0.0,0.0,0.0,48.89,24.04,21.08,24.35,83.4,96.3,0.944,LPath
+c.3469G>T,p.Gly1157Cys,B4,Pathogenic/Likely pathogenic,2,VCV000142773.30,buried core,True,0.0,0.0,0.0,48.22,25.45,23.74,28.47,81.5,95.6,0.987,LPath
+c.3469G>A,p.Gly1157Ser,B4,Likely pathogenic,2,VCV000089393.19,buried core,True,0.0,0.0,0.0,48.22,25.45,23.74,28.47,81.5,95.6,0.949,LPath
+c.3470G>A,p.Gly1157Asp,B4,Pathogenic/Likely pathogenic,2,VCV000619540.11,buried core,True,0.0,0.0,0.0,48.22,25.45,23.74,28.47,81.5,95.6,0.994,LPath
+c.3577G>A,p.Glu1193Lys,B4,Pathogenic/Likely pathogenic,2,VCV000089422.25,buried core,True,0.01,0.01,0.01,50.09,6.25,11.26,11.21,82.5,89.4,0.999,LPath
+c.3592G>C,p.Ala1198Pro,B4,Likely pathogenic,2,VCV001732998.4,MSH2 interface,True,0.4,0.04,0.04,54.65,3.42,20.0,19.39,80.9,92.4,0.997,LPath
+c.3632T>C,p.Leu1211Pro,B4,Pathogenic,3,VCV000219294.25,buried core,True,0.0,0.0,0.0,50.66,12.8,11.99,11.27,79.0,96.9,0.998,LPath
+c.3725G>A,p.Arg1242His,B4,Pathogenic/Likely pathogenic,2,VCV000140866.46,buried core,True,0.0,0.0,0.0,57.7,15.9,17.96,17.97,78.9,96.3,0.851,LPath
